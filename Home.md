@@ -1,1 +1,1 @@
-Welcome to the ctf wiki!
+Welcome to the ctf wiki! Check the sidebar for useful information
