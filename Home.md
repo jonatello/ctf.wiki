@@ -11,19 +11,19 @@ KringleCon (SANS Institute) - https://www.holidayhackchallenge.com/past-challeng
 * 2017 - Wintered - https://www.holidayhackchallenge.com/2017/
 * 2018 - KringleCon - https://www.holidayhackchallenge.com/2018/
 
-Pico CTF (Carnegie Mellon University):
-	• picoCTF 2017
-	• picoCTF 2018
+Pico CTF (Carnegie Mellon University) - https://picoctf.com/:
+* picoCTF 2017 - https://2017game.picoctf.com
+* picoCTF 2018 - https://2018game.picoctf.com/
 
-OverTheWire:
-	• OverTheWire Advent Bonanza 2018
+OverTheWire - http://overthewire.org/wargames/:
+* OverTheWire Advent Bonanza 2018 - https://advent2018.overthewire.org/
 
-UnderTheWire
+UnderTheWire - http://underthewire.tech/
 
-Hack This Site!
+POSH-Hunter - https://posh-hunter.com/
 
-Hack The Box
+Hack This Site! - https://www.hackthissite.org/
 
-PoSh Hunter
+Hack The Box - https://www.hackthebox.eu/
 
-Try 2 Hack
+Try 2 Hack - http://try2hack.nl/
